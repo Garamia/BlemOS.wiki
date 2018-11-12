@@ -1,5 +1,10 @@
 # WindowManager
 
+## Info
+
+Namespace: BlemOS.Engine
+
+Can be used in: BlemOS.Apps, BlemOS.Registry, BlemOS.Main
 
 ## Methods
 
